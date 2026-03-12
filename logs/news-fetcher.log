@@ -1,0 +1,835 @@
+Starting Daily News Fetcher...
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Fetched 2 articles for: 殯葬業
+Fetched 2 articles for: 殯葬產業
+Fetched 2 articles for: 長照與銀髮健康
+Fetched 2 articles for: 旅遊業
+Fetched 2 articles for: 飯店業
+Total unique articles: 10
+Crawling: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMie0FVX3lxTE1SMU0zOTNOX3J0aW03SFlxbmJlUTdQU3JDQm9TNVBUaE51OTFHT1lXeVN0TVRmaGUwZlVEeUVGbWhxTnQ3bXk0b3h0ajlLTUNUTmVybXJLZnJuemFPT2Qzbm14a182cnZpaG9Xc1FzempuSGktdkUzeDFHbw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMie0FVX3lxTE1SMU0zOTNOX3J0aW03SFlxbmJlUTdQU3JDQm9TNVBUaE51OTFHT1lXeVN0TVRmaGUwZlVEeUVGbWhxTnQ3bXk0b3h0ajlLTUNUTmVybXJLZnJuemFPT2Qzbm14a182cnZpaG9Xc1FzempuSGktdkUzeDFHbw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Y1NvV19kRU0wdlVZSndlbzRrZVFCeHJEdFZWSlg0aDlkRHNYOXBMMnhBb1V4TnE0VEw1UlJpQWt6TlRWOEVTdUR4V1pET21hRGZvMkJLVmhoZU5UVXBr0gFkQVVfeXFMTVdqN2lkbHpjX3FKLUZQTnBoZVlva0FONk9DZTYtRWV5cERTLXlYdjVQOEVEaGxWeUV0cTI1TDNGZEh3dE51Q3dhRHpzaTB0MUYwMVJMNElERzJYUFZuOVVGdGNWTQ?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Y1NvV19kRU0wdlVZSndlbzRrZVFCeHJEdFZWSlg0aDlkRHNYOXBMMnhBb1V4TnE0VEw1UlJpQWt6TlRWOEVTdUR4V1pET21hRGZvMkJLVmhoZU5UVXBr0gFkQVVfeXFMTVdqN2lkbHpjX3FKLUZQTnBoZVlva0FONk9DZTYtRWV5cERTLXlYdjVQOEVEaGxWeUV0cTI1TDNGZEh3dE51Q3dhRHpzaTB0MUYwMVJMNElERzJYUFZuOVVGdGNWTQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiX0FVX3lxTE91cGZEZEMyTDExb3J3SjlHbVZYR3BqMHZIZEZobHhwOU5sMG0tYURYdEJkRlVvbk5uSjV5VzgtVHV3NTZmRTl5N0ltdnQyR0FESFhpX05MUVB0STVDZFZn?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiX0FVX3lxTE91cGZEZEMyTDExb3J3SjlHbVZYR3BqMHZIZEZobHhwOU5sMG0tYURYdEJkRlVvbk5uSjV5VzgtVHV3NTZmRTl5N0ltdnQyR0FESFhpX05MUVB0STVDZFZn?oc=5&hl=en-US&gl=US&ceid=US:en
+Starting Daily News Fetcher...
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Fetched 2 articles for: 殯葬業
+Fetched 2 articles for: 殯葬產業
+Fetched 2 articles for: 長照與銀髮健康
+Fetched 2 articles for: 旅遊業
+Fetched 2 articles for: 飯店業
+Total unique articles: 10
+Crawling: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMie0FVX3lxTE1SMU0zOTNOX3J0aW03SFlxbmJlUTdQU3JDQm9TNVBUaE51OTFHT1lXeVN0TVRmaGUwZlVEeUVGbWhxTnQ3bXk0b3h0ajlLTUNUTmVybXJLZnJuemFPT2Qzbm14a182cnZpaG9Xc1FzempuSGktdkUzeDFHbw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMie0FVX3lxTE1SMU0zOTNOX3J0aW03SFlxbmJlUTdQU3JDQm9TNVBUaE51OTFHT1lXeVN0TVRmaGUwZlVEeUVGbWhxTnQ3bXk0b3h0ajlLTUNUTmVybXJLZnJuemFPT2Qzbm14a182cnZpaG9Xc1FzempuSGktdkUzeDFHbw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Y1NvV19kRU0wdlVZSndlbzRrZVFCeHJEdFZWSlg0aDlkRHNYOXBMMnhBb1V4TnE0VEw1UlJpQWt6TlRWOEVTdUR4V1pET21hRGZvMkJLVmhoZU5UVXBr0gFkQVVfeXFMTVdqN2lkbHpjX3FKLUZQTnBoZVlva0FONk9DZTYtRWV5cERTLXlYdjVQOEVEaGxWeUV0cTI1TDNGZEh3dE51Q3dhRHpzaTB0MUYwMVJMNElERzJYUFZuOVVGdGNWTQ?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Y1NvV19kRU0wdlVZSndlbzRrZVFCeHJEdFZWSlg0aDlkRHNYOXBMMnhBb1V4TnE0VEw1UlJpQWt6TlRWOEVTdUR4V1pET21hRGZvMkJLVmhoZU5UVXBr0gFkQVVfeXFMTVdqN2lkbHpjX3FKLUZQTnBoZVlva0FONk9DZTYtRWV5cERTLXlYdjVQOEVEaGxWeUV0cTI1TDNGZEh3dE51Q3dhRHpzaTB0MUYwMVJMNElERzJYUFZuOVVGdGNWTQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNTExei14WGlsVi1meV80ZjNoU3lVZlJRQzYxcVFacHlSRk40SjhTcWhncjZKOTdvOGRHMWxUTm84cXNVRnNCYXNpMWhyU1hv?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNTExei14WGlsVi1meV80ZjNoU3lVZlJRQzYxcVFacHlSRk40SjhTcWhncjZKOTdvOGRHMWxUTm84cXNVRnNCYXNpMWhyU1hv?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiX0FVX3lxTE91cGZEZEMyTDExb3J3SjlHbVZYR3BqMHZIZEZobHhwOU5sMG0tYURYdEJkRlVvbk5uSjV5VzgtVHV3NTZmRTl5N0ltdnQyR0FESFhpX05MUVB0STVDZFZn?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiX0FVX3lxTE91cGZEZEMyTDExb3J3SjlHbVZYR3BqMHZIZEZobHhwOU5sMG0tYURYdEJkRlVvbk5uSjV5VzgtVHV3NTZmRTl5N0ltdnQyR0FESFhpX05MUVB0STVDZFZn?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaSEYwcWszd0Mxd184MTRKcTBGOWI1OE4tZXdnRmlfRGdTMXZvMi1jVmNtOThJdVFETFlycmFwMWhhUy1TWlE3WVpjMGtaQQ?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaSEYwcWszd0Mxd184MTRKcTBGOWI1OE4tZXdnRmlfRGdTMXZvMi1jVmNtOThJdVFETFlycmFwMWhhUy1TWlE3WVpjMGtaQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMitAJBVV95cUxOQlkxbUNtUzVoVVpVYWhuNVlvWUZ1YUEwUEhCaFh0QWNGRDFIT3M5cDhWRUtCbUFXd0hqYXZndGdvTTFoTXhXZUFHeTd0TUtuTDJ3bWpEV0lVcXVBTW9ITm1mQm5MQ2NXLTd4ZUM4REpQWVRJQkY5TmV5MGtnemNfN0lKUWtUci1aYThZZmRYOF95R0VJT2VUWGl5SmNDUktTTnBpOHRYejhMVWg5TFdPR0V0QlJDSkFFMXZ4d0hhOTZWUUM2ZExVTVlzSGZzX2RlekJTUEpZM21ReWhNNlVSVFdWanF5ZWs5YklUMGZ6YjV4T09OLXFkWUpBOVJ0VnlxWnYxZVJKY29vZDAyaEFOTGNpZDF3TXEyLUM0Qmdfc0VXX0w5a2J5eFZocTJhQ0c1RTI5OA?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMitAJBVV95cUxOQlkxbUNtUzVoVVpVYWhuNVlvWUZ1YUEwUEhCaFh0QWNGRDFIT3M5cDhWRUtCbUFXd0hqYXZndGdvTTFoTXhXZUFHeTd0TUtuTDJ3bWpEV0lVcXVBTW9ITm1mQm5MQ2NXLTd4ZUM4REpQWVRJQkY5TmV5MGtnemNfN0lKUWtUci1aYThZZmRYOF95R0VJT2VUWGl5SmNDUktTTnBpOHRYejhMVWg5TFdPR0V0QlJDSkFFMXZ4d0hhOTZWUUM2ZExVTVlzSGZzX2RlekJTUEpZM21ReWhNNlVSVFdWanF5ZWs5YklUMGZ6YjV4T09OLXFkWUpBOVJ0VnlxWnYxZVJKY29vZDAyaEFOTGNpZDF3TXEyLUM0Qmdfc0VXX0w5a2J5eFZocTJhQ0c1RTI5OA?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMivwJBVV95cUxOdE1aUkJtQ2Y2YUNXQlp4XzJZVW5BX25nMjFja212MFEydGF0NXJ1U3Z0MHVhQTlmRGFHdDh3cFRWZElEUVFkSWw1ZDd3MzlqbTFwTkJnd2didHZKYnFsV0RHZVJwWGRMQ1BjcnJHdmhTYTFJN3lSTVFLcXc5ODlsb1VaUkRqN1ZrbXltdkhJdm01MEdHQzBNWURFSGIyb2dWcFpyc3RPTjRLWmR5azdZRjVlZHlTT0IwSHZUV3VUOXVSdHduR25fMHNISWZNdVkxM1ljcXVvYXB2Vm1zRWxtNFBfU0pzRlh0T0I4NHJzbnNGWnNHY21NazdGaW0zaHQ0X0xsRDRWdndkeFVyR1hSVktubTR4NlRyUnh5TmU0anlGRXdKT1d1MUYzWUJjc3Zxamg0bi1xQUdoWDBZMU9z?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMivwJBVV95cUxOdE1aUkJtQ2Y2YUNXQlp4XzJZVW5BX25nMjFja212MFEydGF0NXJ1U3Z0MHVhQTlmRGFHdDh3cFRWZElEUVFkSWw1ZDd3MzlqbTFwTkJnd2didHZKYnFsV0RHZVJwWGRMQ1BjcnJHdmhTYTFJN3lSTVFLcXc5ODlsb1VaUkRqN1ZrbXltdkhJdm01MEdHQzBNWURFSGIyb2dWcFpyc3RPTjRLWmR5azdZRjVlZHlTT0IwSHZUV3VUOXVSdHduR25fMHNISWZNdVkxM1ljcXVvYXB2Vm1zRWxtNFBfU0pzRlh0T0I4NHJzbnNGWnNHY21NazdGaW0zaHQ0X0xsRDRWdndkeFVyR1hSVktubTR4NlRyUnh5TmU0anlGRXdKT1d1MUYzWUJjc3Zxamg0bi1xQUdoWDBZMU9z?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PeWRST0VfS2ZWNHoxWDR0ckJ6Q3ZabXBrQXFBdUtKdHZrUDNSeEFBTjB0ZWh3am9tVldsLVRDdzk3OHZYLVB6cjB30gFfQVVfeXFMTkNaUDRaYldOZEl4YkgzbTdWR2k3dV9FUU1KVzZXY3BabE9yUEMxaFhZeDZQSVg1el9FdHJaMTNuYnp5X0ZQTGhTUVExN0NWQUo4dDhRTHBFdmNrOWw3VG8?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PeWRST0VfS2ZWNHoxWDR0ckJ6Q3ZabXBrQXFBdUtKdHZrUDNSeEFBTjB0ZWh3am9tVldsLVRDdzk3OHZYLVB6cjB30gFfQVVfeXFMTkNaUDRaYldOZEl4YkgzbTdWR2k3dV9FUU1KVzZXY3BabE9yUEMxaFhZeDZQSVg1el9FdHJaMTNuYnp5X0ZQTGhTUVExN0NWQUo4dDhRTHBFdmNrOWw3VG8?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+
+--- Article Scores ---
+Score  40 | Topics: [長照醫療, 長者銀髮]                   | 失速高齡社會》解方篇穩固長照財源鬆綁民間資金- 日報 - 工商時報
+Score  35 | Topics: [飯店, 旅遊觀光]                     | 串聯節慶行銷奏效、住宿與旅遊人次創佳績 「台中嗨8全城開趴」帶動觀光熱潮 | 王秀禾 | 地方新聞 - 風傳媒
+Score  20 | Topics: [長照醫療]                         | 病患出院就接上長照 醫院最高可獲每案2千元獎勵 - 客新聞 HakkaNews
+Score  15 | Topics: [殯葬]                           | 不是第一次造謠！AI照抹黑台人垃圾丟滿東蛋這帳號疫情時還瞎喊「台灣殯儀館堆屍」 | 張大任| 新聞 - 風傳媒
+Score  15 | Topics: [殯葬]                           | 中國工人猝死多 年節多地殯儀館爆滿 - 新唐人電視台
+Score  15 | Topics: [殯葬]                           | 中國經濟寒冬無死角！殯葬龍頭「撐不住」血虧高達11億 - 自由財經
+Score  15 | Topics: [旅遊觀光]                         | 旅遊熱！五福去年EPS 10.01元、配息7.5元雙創新高 - Yahoo股市
+Score  15 | Topics: [飯店]                           | 晶華酒店連莊上市櫃飯店獲利王 EPS 11.42元配息10.74元 - Yahoo新聞
+Score  15 | Topics: [飯店]                           | 李多慧台韓戰後沒回飯店！頂7度低溫街頭狂奔　經紀人邊喘邊問：為什麼 - 三立娛樂星聞
+Score   0 | Topics: []                             | 不配息≠吝嗇！這家台股企業走「波克夏模式」 長線滾出大複利 - 財訊
+Summarizing: 失速高齡社會》解方篇穩固長照財源鬆綁民間資金- 日報 - 工商時報
+Claude API error: 400 → {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CYu1qrnnHNwRsqyUCGQh4"}
+Summarizing: 串聯節慶行銷奏效、住宿與旅遊人次創佳績 「台中嗨8全城開趴」帶動觀光熱潮 | 王秀禾 | 地方新聞 - 風傳媒
+Claude API error: 400 → {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CYu1qtAdRzSf3XQrrwCoL"}
+Summarizing: 病患出院就接上長照 醫院最高可獲每案2千元獎勵 - 客新聞 HakkaNews
+Claude API error: 400 → {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CYu1quS2na7omgkQhJfPf"}
+Summarizing: 不是第一次造謠！AI照抹黑台人垃圾丟滿東蛋這帳號疫情時還瞎喊「台灣殯儀館堆屍」 | 張大任| 新聞 - 風傳媒
+Claude API error: 400 → {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CYu1qvkQV3jfj4FUq4HhA"}
+Summarizing: 中國工人猝死多 年節多地殯儀館爆滿 - 新唐人電視台
+Claude API error: 400 → {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CYu1qx5mijKbr3pxBvMcH"}
+
+--- Digest Preview ---
+📰 每日新聞摘要 2026-03-10
+
+━━━━━━━━━━━━━━━
+📌 殯葬業
+
+1. （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5">來源</a>
+
+2. （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5">來源</a>
+
+━━━━━━━━━━━━━━━
+📌 長照與銀髮健康
+
+1. （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE91cGZEZEMyTDExb3J3SjlHbVZYR3BqMHZIZEZobHhwOU5sMG0tYURYdEJkRlVvbk5uSjV5VzgtVHV3NTZmRTl5N0ltdnQyR0FESFhpX05MUVB0STVDZFZn?oc=5">來源</a>
+
+2. （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNTExei14WGlsVi1meV80ZjNoU3lVZlJRQzYxcVFacHlSRk40SjhTcWhncjZKOTdvOGRHMWxUTm84cXNVRnNCYXNpMWhyU1hv?oc=5">來源</a>
+
+━━━━━━━━━━━━━━━
+📌 旅遊業
+
+1. （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaSEYwcWszd0Mxd184MTRKcTBGOWI1OE4tZXdnRmlfRGdTMXZvMi1jVmNtOThJdVFETFlycmFwMWhhUy1TWlE3WVpjMGtaQQ?oc=5">來源</a>
+Sending 1 Telegram message(s).
+Telegram message sent successfully.
+Done.
+Starting Daily News Fetcher...
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Fetched 2 articles for: 殯葬業
+Fetched 2 articles for: 殯葬產業
+Fetched 0 articles for: 長照與銀髮健康
+Fetched 2 articles for: 旅遊業
+Fetched 2 articles for: 飯店業
+Total unique articles: 8
+Crawling: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMie0FVX3lxTE1SMU0zOTNOX3J0aW03SFlxbmJlUTdQU3JDQm9TNVBUaE51OTFHT1lXeVN0TVRmaGUwZlVEeUVGbWhxTnQ3bXk0b3h0ajlLTUNUTmVybXJLZnJuemFPT2Qzbm14a182cnZpaG9Xc1FzempuSGktdkUzeDFHbw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMie0FVX3lxTE1SMU0zOTNOX3J0aW03SFlxbmJlUTdQU3JDQm9TNVBUaE51OTFHT1lXeVN0TVRmaGUwZlVEeUVGbWhxTnQ3bXk0b3h0ajlLTUNUTmVybXJLZnJuemFPT2Qzbm14a182cnZpaG9Xc1FzempuSGktdkUzeDFHbw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Y1NvV19kRU0wdlVZSndlbzRrZVFCeHJEdFZWSlg0aDlkRHNYOXBMMnhBb1V4TnE0VEw1UlJpQWt6TlRWOEVTdUR4V1pET21hRGZvMkJLVmhoZU5UVXBr0gFkQVVfeXFMTVdqN2lkbHpjX3FKLUZQTnBoZVlva0FONk9DZTYtRWV5cERTLXlYdjVQOEVEaGxWeUV0cTI1TDNGZEh3dE51Q3dhRHpzaTB0MUYwMVJMNElERzJYUFZuOVVGdGNWTQ?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Y1NvV19kRU0wdlVZSndlbzRrZVFCeHJEdFZWSlg0aDlkRHNYOXBMMnhBb1V4TnE0VEw1UlJpQWt6TlRWOEVTdUR4V1pET21hRGZvMkJLVmhoZU5UVXBr0gFkQVVfeXFMTVdqN2lkbHpjX3FKLUZQTnBoZVlva0FONk9DZTYtRWV5cERTLXlYdjVQOEVEaGxWeUV0cTI1TDNGZEh3dE51Q3dhRHpzaTB0MUYwMVJMNElERzJYUFZuOVVGdGNWTQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XbmpERlY4WlZJWkxVdlpzV09mZG1BV2dZNnBzWlFRcXNySWpMazU3VEExblFhdUh2eG9HTWh2Z0I4RDI2eFNUSU00d3NHcEMwalE?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XbmpERlY4WlZJWkxVdlpzV09mZG1BV2dZNnBzWlFRcXNySWpMazU3VEExblFhdUh2eG9HTWh2Z0I4RDI2eFNUSU00d3NHcEMwalE?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMigAJBVV95cUxNZTM2czctNzdkeU1pTUhhWXFhaWI3ZE5OeU45SWpHczkweGxOLUR4aXlQZzUwOTA1ay03U0h4QVpmZlRqMlhiQXlCWVdjc05fX3BTNHhueTlIUnFDY20wRHRhRk5IRDZzaV9iT3RFdktfZUx6Vl9FZEJuajI5V2V5V2s0Mnh1RkY1TGxQM2R3ZTU4c1VpTDJocmxiVHVOdGJtT2RmMTRsTmZXb2w5VDdBNGxoTHNpREVXd3pXRTVSLXZXRlhYVGRudm1YNDBCRy1hMzZJM21YYUR1R3VDLTUyQmpnTVBxWW9tSUVpR1Q2TElnS205Nk84d2h4emFmT0hS?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMigAJBVV95cUxNZTM2czctNzdkeU1pTUhhWXFhaWI3ZE5OeU45SWpHczkweGxOLUR4aXlQZzUwOTA1ay03U0h4QVpmZlRqMlhiQXlCWVdjc05fX3BTNHhueTlIUnFDY20wRHRhRk5IRDZzaV9iT3RFdktfZUx6Vl9FZEJuajI5V2V5V2s0Mnh1RkY1TGxQM2R3ZTU4c1VpTDJocmxiVHVOdGJtT2RmMTRsTmZXb2w5VDdBNGxoTHNpREVXd3pXRTVSLXZXRlhYVGRudm1YNDBCRy1hMzZJM21YYUR1R3VDLTUyQmpnTVBxWW9tSUVpR1Q2TElnS205Nk84d2h4emFmT0hS?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMivwJBVV95cUxOdE1aUkJtQ2Y2YUNXQlp4XzJZVW5BX25nMjFja212MFEydGF0NXJ1U3Z0MHVhQTlmRGFHdDh3cFRWZElEUVFkSWw1ZDd3MzlqbTFwTkJnd2didHZKYnFsV0RHZVJwWGRMQ1BjcnJHdmhTYTFJN3lSTVFLcXc5ODlsb1VaUkRqN1ZrbXltdkhJdm01MEdHQzBNWURFSGIyb2dWcFpyc3RPTjRLWmR5azdZRjVlZHlTT0IwSHZUV3VUOXVSdHduR25fMHNISWZNdVkxM1ljcXVvYXB2Vm1zRWxtNFBfU0pzRlh0T0I4NHJzbnNGWnNHY21NazdGaW0zaHQ0X0xsRDRWdndkeFVyR1hSVktubTR4NlRyUnh5TmU0anlGRXdKT1d1MUYzWUJjc3Zxamg0bi1xQUdoWDBZMU9z?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMivwJBVV95cUxOdE1aUkJtQ2Y2YUNXQlp4XzJZVW5BX25nMjFja212MFEydGF0NXJ1U3Z0MHVhQTlmRGFHdDh3cFRWZElEUVFkSWw1ZDd3MzlqbTFwTkJnd2didHZKYnFsV0RHZVJwWGRMQ1BjcnJHdmhTYTFJN3lSTVFLcXc5ODlsb1VaUkRqN1ZrbXltdkhJdm01MEdHQzBNWURFSGIyb2dWcFpyc3RPTjRLWmR5azdZRjVlZHlTT0IwSHZUV3VUOXVSdHduR25fMHNISWZNdVkxM1ljcXVvYXB2Vm1zRWxtNFBfU0pzRlh0T0I4NHJzbnNGWnNHY21NazdGaW0zaHQ0X0xsRDRWdndkeFVyR1hSVktubTR4NlRyUnh5TmU0anlGRXdKT1d1MUYzWUJjc3Zxamg0bi1xQUdoWDBZMU9z?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PeWRST0VfS2ZWNHoxWDR0ckJ6Q3ZabXBrQXFBdUtKdHZrUDNSeEFBTjB0ZWh3am9tVldsLVRDdzk3OHZYLVB6cjB30gFfQVVfeXFMTkNaUDRaYldOZEl4YkgzbTdWR2k3dV9FUU1KVzZXY3BabE9yUEMxaFhZeDZQSVg1el9FdHJaMTNuYnp5X0ZQTGhTUVExN0NWQUo4dDhRTHBFdmNrOWw3VG8?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PeWRST0VfS2ZWNHoxWDR0ckJ6Q3ZabXBrQXFBdUtKdHZrUDNSeEFBTjB0ZWh3am9tVldsLVRDdzk3OHZYLVB6cjB30gFfQVVfeXFMTkNaUDRaYldOZEl4YkgzbTdWR2k3dV9FUU1KVzZXY3BabE9yUEMxaFhZeDZQSVg1el9FdHJaMTNuYnp5X0ZQTGhTUVExN0NWQUo4dDhRTHBFdmNrOWw3VG8?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+
+--- Article Scores ---
+Score  15 | Topics: [殯葬]                           | 不是第一次造謠！AI照抹黑台人垃圾丟滿東蛋這帳號疫情時還瞎喊「台灣殯儀館堆屍」 | 張大任| 新聞 - 風傳媒
+Score  15 | Topics: [殯葬]                           | 中國工人猝死多 年節多地殯儀館爆滿 - 新唐人電視台
+Score  15 | Topics: [殯葬]                           | 中國經濟寒冬無死角！殯葬龍頭「撐不住」血虧高達11億 - 自由財經
+Score  15 | Topics: [旅遊觀光]                         | 麗星郵輪2026年旅遊市場與暑假親子出遊搶商機 - 中華日報
+Score  15 | Topics: [旅遊觀光]                         | 中台旅遊免載App 手機玩遍山海攻略 - Yahoo新聞
+Score  15 | Topics: [飯店]                           | 晶華酒店連莊上市櫃飯店獲利王 EPS 11.42元配息10.74元 - Yahoo新聞
+Score  15 | Topics: [飯店]                           | 李多慧台韓戰後沒回飯店！頂7度低溫街頭狂奔　經紀人邊喘邊問：為什麼 - 三立娛樂星聞
+Score   0 | Topics: []                             | 不配息≠吝嗇！這家台股企業走「波克夏模式」 長線滾出大複利 - 財訊
+Summarizing: 不是第一次造謠！AI照抹黑台人垃圾丟滿東蛋這帳號疫情時還瞎喊「台灣殯儀館堆屍」 | 張大任| 新聞 - 風傳媒
+Gemini API error: 429 → {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 59.825015158s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "59s"
+      }
+    ]
+  }
+}
+
+Summarizing: 中國工人猝死多 年節多地殯儀館爆滿 - 新唐人電視台
+Gemini API error: 429 → {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 59.753207222s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "59s"
+      }
+    ]
+  }
+}
+
+Summarizing: 中國經濟寒冬無死角！殯葬龍頭「撐不住」血虧高達11億 - 自由財經
+Gemini API error: 429 → {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 59.673080075s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "59s"
+      }
+    ]
+  }
+}
+
+Summarizing: 麗星郵輪2026年旅遊市場與暑假親子出遊搶商機 - 中華日報
+Gemini API error: 429 → {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 59.612325443s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "59s"
+      }
+    ]
+  }
+}
+
+Summarizing: 中台旅遊免載App 手機玩遍山海攻略 - Yahoo新聞
+Gemini API error: 429 → {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 59.548308291s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "59s"
+      }
+    ]
+  }
+}
+
+
+--- Digest Preview ---
+📰 每日新聞摘要 2026-03-10
+
+━━━━━━━━━━━━━━━
+📌 殯葬業
+
+1. （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5">來源</a>
+
+2. （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5">來源</a>
+
+━━━━━━━━━━━━━━━
+📌 殯葬產業
+
+1. （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Y1NvV19kRU0wdlVZSndlbzRrZVFCeHJEdFZWSlg0aDlkRHNYOXBMMnhBb1V4TnE0VEw1UlJpQWt6TlRWOEVTdUR4V1pET21hRGZvMkJLVmhoZU5UVXBr0gFkQVVfeXFMTVdqN2lkbHpjX3FKLUZQTnBoZVlva0FONk9DZTYtRWV5cERTLXlYdjVQOEVEaGxWeUV0cTI1TDNGZEh3dE51Q3dhRHpzaTB0MUYwMVJMNElERzJYUFZuOVVGdGNWTQ?oc=5">來源</a>
+
+━━━━━━━━━━━━━━━
+📌 旅遊業
+
+1. （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XbmpERlY4WlZJWkxVdlpzV09mZG1BV2dZNnBzWlFRcXNySWpMazU3VEExblFhdUh2eG9HTWh2Z0I4RDI2eFNUSU00d3NHcEMwalE?oc=5">來源</a>
+
+2. （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxNZTM2czctNzdkeU1pTUhhWXFhaWI3ZE5OeU45SWpHczkweGxOLUR4aXlQZzUwOTA1ay03U0h4QVpmZlRqMlhiQXlCWVdjc05fX3BTNHhueTlIUnFDY20wRHRhRk5IRDZzaV9iT3RFdktfZUx6Vl9FZEJuajI5V2V5V2s0Mnh1RkY1TGxQM2R3ZTU4c1VpTDJocmxiVHVOdGJtT2RmMTRsTmZXb2w5VDdBNGxoTHNpREVXd3pXRTVSLXZXRlhYVGRudm1YNDBCRy1hMzZJM21YYUR1R3VDLTUyQmpnTVBxWW9tSUVpR1Q2TElnS205Nk84d2h4emFmT0hS?oc=5">來源</a>
+Sending 1 Telegram message(s).
+Telegram message sent successfully.
+Done.
+Starting Daily News Fetcher...
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Fetched 2 articles for: 殯葬業
+Fetched 0 articles for: 殯葬產業
+Fetched 2 articles for: 長照與銀髮健康
+Fetched 2 articles for: 旅遊業
+Fetched 2 articles for: 飯店業
+Total unique articles: 8
+Crawling: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNTExei14WGlsVi1meV80ZjNoU3lVZlJRQzYxcVFacHlSRk40SjhTcWhncjZKOTdvOGRHMWxUTm84cXNVRnNCYXNpMWhyU1hv?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNTExei14WGlsVi1meV80ZjNoU3lVZlJRQzYxcVFacHlSRk40SjhTcWhncjZKOTdvOGRHMWxUTm84cXNVRnNCYXNpMWhyU1hv?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiX0FVX3lxTE91cGZEZEMyTDExb3J3SjlHbVZYR3BqMHZIZEZobHhwOU5sMG0tYURYdEJkRlVvbk5uSjV5VzgtVHV3NTZmRTl5N0ltdnQyR0FESFhpX05MUVB0STVDZFZn?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiX0FVX3lxTE91cGZEZEMyTDExb3J3SjlHbVZYR3BqMHZIZEZobHhwOU5sMG0tYURYdEJkRlVvbk5uSjV5VzgtVHV3NTZmRTl5N0ltdnQyR0FESFhpX05MUVB0STVDZFZn?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XbmpERlY4WlZJWkxVdlpzV09mZG1BV2dZNnBzWlFRcXNySWpMazU3VEExblFhdUh2eG9HTWh2Z0I4RDI2eFNUSU00d3NHcEMwalE?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XbmpERlY4WlZJWkxVdlpzV09mZG1BV2dZNnBzWlFRcXNySWpMazU3VEExblFhdUh2eG9HTWh2Z0I4RDI2eFNUSU00d3NHcEMwalE?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaSEYwcWszd0Mxd184MTRKcTBGOWI1OE4tZXdnRmlfRGdTMXZvMi1jVmNtOThJdVFETFlycmFwMWhhUy1TWlE3WVpjMGtaQQ?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaSEYwcWszd0Mxd184MTRKcTBGOWI1OE4tZXdnRmlfRGdTMXZvMi1jVmNtOThJdVFETFlycmFwMWhhUy1TWlE3WVpjMGtaQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMivwJBVV95cUxOdE1aUkJtQ2Y2YUNXQlp4XzJZVW5BX25nMjFja212MFEydGF0NXJ1U3Z0MHVhQTlmRGFHdDh3cFRWZElEUVFkSWw1ZDd3MzlqbTFwTkJnd2didHZKYnFsV0RHZVJwWGRMQ1BjcnJHdmhTYTFJN3lSTVFLcXc5ODlsb1VaUkRqN1ZrbXltdkhJdm01MEdHQzBNWURFSGIyb2dWcFpyc3RPTjRLWmR5azdZRjVlZHlTT0IwSHZUV3VUOXVSdHduR25fMHNISWZNdVkxM1ljcXVvYXB2Vm1zRWxtNFBfU0pzRlh0T0I4NHJzbnNGWnNHY21NazdGaW0zaHQ0X0xsRDRWdndkeFVyR1hSVktubTR4NlRyUnh5TmU0anlGRXdKT1d1MUYzWUJjc3Zxamg0bi1xQUdoWDBZMU9z?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMivwJBVV95cUxOdE1aUkJtQ2Y2YUNXQlp4XzJZVW5BX25nMjFja212MFEydGF0NXJ1U3Z0MHVhQTlmRGFHdDh3cFRWZElEUVFkSWw1ZDd3MzlqbTFwTkJnd2didHZKYnFsV0RHZVJwWGRMQ1BjcnJHdmhTYTFJN3lSTVFLcXc5ODlsb1VaUkRqN1ZrbXltdkhJdm01MEdHQzBNWURFSGIyb2dWcFpyc3RPTjRLWmR5azdZRjVlZHlTT0IwSHZUV3VUOXVSdHduR25fMHNISWZNdVkxM1ljcXVvYXB2Vm1zRWxtNFBfU0pzRlh0T0I4NHJzbnNGWnNHY21NazdGaW0zaHQ0X0xsRDRWdndkeFVyR1hSVktubTR4NlRyUnh5TmU0anlGRXdKT1d1MUYzWUJjc3Zxamg0bi1xQUdoWDBZMU9z?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PeWRST0VfS2ZWNHoxWDR0ckJ6Q3ZabXBrQXFBdUtKdHZrUDNSeEFBTjB0ZWh3am9tVldsLVRDdzk3OHZYLVB6cjB30gFfQVVfeXFMTkNaUDRaYldOZEl4YkgzbTdWR2k3dV9FUU1KVzZXY3BabE9yUEMxaFhZeDZQSVg1el9FdHJaMTNuYnp5X0ZQTGhTUVExN0NWQUo4dDhRTHBFdmNrOWw3VG8?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PeWRST0VfS2ZWNHoxWDR0ckJ6Q3ZabXBrQXFBdUtKdHZrUDNSeEFBTjB0ZWh3am9tVldsLVRDdzk3OHZYLVB6cjB30gFfQVVfeXFMTkNaUDRaYldOZEl4YkgzbTdWR2k3dV9FUU1KVzZXY3BabE9yUEMxaFhZeDZQSVg1el9FdHJaMTNuYnp5X0ZQTGhTUVExN0NWQUo4dDhRTHBFdmNrOWw3VG8?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+
+--- Article Scores ---
+Score  40 | Topics: [長照醫療, 長者銀髮]                   | 失速高齡社會》解方篇穩固長照財源鬆綁民間資金- 日報 - 工商時報
+Score  35 | Topics: [飯店, 旅遊觀光]                     | 串聯節慶行銷奏效、住宿與旅遊人次創佳績 「台中嗨8全城開趴」帶動觀光熱潮 | 王秀禾 | 地方新聞 - 風傳媒
+Score  20 | Topics: [長照醫療]                         | 病患出院就接上長照 醫院最高可獲每案2千元獎勵 - 客新聞 HakkaNews
+Score  15 | Topics: [殯葬]                           | 不是第一次造謠！AI照抹黑台人垃圾丟滿東蛋這帳號疫情時還瞎喊「台灣殯儀館堆屍」 | 張大任| 新聞 - 風傳媒
+Score  15 | Topics: [殯葬]                           | 中國工人猝死多 年節多地殯儀館爆滿 - 新唐人電視台
+Score  15 | Topics: [旅遊觀光]                         | 麗星郵輪2026年旅遊市場與暑假親子出遊搶商機 - 中華日報
+Score  15 | Topics: [飯店]                           | 晶華酒店連莊上市櫃飯店獲利王 EPS 11.42元配息10.74元 - Yahoo新聞
+Score  15 | Topics: [飯店]                           | 李多慧台韓戰後沒回飯店！頂7度低溫街頭狂奔　經紀人邊喘邊問：為什麼 - 三立娛樂星聞
+Summarizing: 失速高齡社會》解方篇穩固長照財源鬆綁民間資金- 日報 - 工商時報
+Gemini API error: 429 → {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.305234633s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "38s"
+      }
+    ]
+  }
+}
+
+Summarizing: 串聯節慶行銷奏效、住宿與旅遊人次創佳績 「台中嗨8全城開趴」帶動觀光熱潮 | 王秀禾 | 地方新聞 - 風傳媒
+Gemini API error: 429 → {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.215542888s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "38s"
+      }
+    ]
+  }
+}
+
+Summarizing: 病患出院就接上長照 醫院最高可獲每案2千元獎勵 - 客新聞 HakkaNews
+Gemini API error: 429 → {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.156539906s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "38s"
+      }
+    ]
+  }
+}
+
+Summarizing: 不是第一次造謠！AI照抹黑台人垃圾丟滿東蛋這帳號疫情時還瞎喊「台灣殯儀館堆屍」 | 張大任| 新聞 - 風傳媒
+Gemini API error: 429 → {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.087355844s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "38s"
+      }
+    ]
+  }
+}
+
+Summarizing: 中國工人猝死多 年節多地殯儀館爆滿 - 新唐人電視台
+Gemini API error: 429 → {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 38.025797019s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "38s"
+      }
+    ]
+  }
+}
+
+
+--- Digest Preview ---
+📰 每日新聞摘要 2026-03-10
+
+━━━━━━━━━━━━━━━
+📌 殯葬業
+
+1. <b>不是第一次造謠！AI照抹黑台人垃圾丟滿東蛋這帳號疫情時還瞎喊「台灣殯儀館堆屍」 | 張大任| 新聞 - 風傳媒</b>
+   💡 （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5">來源</a>
+
+2. <b>中國工人猝死多 年節多地殯儀館爆滿 - 新唐人電視台</b>
+   💡 （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5">來源</a>
+
+━━━━━━━━━━━━━━━
+📌 長照與銀髮健康
+
+1. <b>失速高齡社會》解方篇穩固長照財源鬆綁民間資金- 日報 - 工商時報</b>
+   💡 （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE91cGZEZEMyTDExb3J3SjlHbVZYR3BqMHZIZEZobHhwOU5sMG0tYURYdEJkRlVvbk5uSjV5VzgtVHV3NTZmRTl5N0ltdnQyR0FESFhpX05MUVB0STVDZFZn?oc=5">來源</a>
+
+2. <b>病患出院就接上長照 醫院最高可獲每案2千元獎勵 - 客新聞 HakkaNews</b>
+   💡 （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNTExei14WGlsVi1meV80ZjNoU3lVZlJRQzYxcVFacHlSRk40SjhTcWhncjZKOTdvOGRHMWxUTm84cXNVRnNCYXNpMWhyU1hv?oc=5">來源</a>
+
+━━━━━━━━━━━━━━━
+📌 旅遊業
+
+1. <b>串聯節慶行銷奏效、住宿與旅遊人次創佳績 「台中嗨8全城開趴」帶動觀光熱潮 | 王秀禾 | 地方新聞 - 風傳媒</b>
+   💡 （摘要失敗）
+   🔗 <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaSEYwcWszd0Mxd184MTRKcTBGOWI1OE4tZXdnRmlfRGdTMXZvMi1jVmNtOThJdVFETFlycmFwMWhhUy1TWlE3WVpjMGtaQQ?oc=5">來源</a>
+Sending 1 Telegram message(s).
+Telegram message sent successfully.
+Done.
+Starting Daily News Fetcher...
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Fetched 2 articles for: 殯葬業
+Fetched 2 articles for: 殯葬產業
+Fetched 2 articles for: 長照與銀髮健康
+Fetched 2 articles for: 旅遊業
+Fetched 2 articles for: 飯店業
+Total unique articles: 10
+Crawling: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uX3YwQ0ZPbUZ3STdoZWlieDJlaF9ZY25md0lTbFc5dFY5X1d0OUpvZTZPZXpCekx3MXI1NTY1WEhDN3lPMmpUTnFXcE5nZw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtLXBFeDdiN2swbU1aZkw4VUwxY2pGMWdEa216T0ZqcC1tMnN5Vmw5WkVQWlJiblZSTHk5OUZxZFo1VHpqX012UnhIRXdlMjNmemJtaHkzeEJFLXktQ243SdIBZkFVX3lxTE14azZlckR2Q1lkSW5SRk90WUQ1R2JqMmZIcW8zTWdPUzJuZTgtMUllVW9nbnhLaUcwWm1FY0ZvbFZhLU5TWHRjcjRrakhmNWN5cHpDQ0ZpVEQwRk5nWUNJZFZfQ0VIdw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMie0FVX3lxTE1SMU0zOTNOX3J0aW03SFlxbmJlUTdQU3JDQm9TNVBUaE51OTFHT1lXeVN0TVRmaGUwZlVEeUVGbWhxTnQ3bXk0b3h0ajlLTUNUTmVybXJLZnJuemFPT2Qzbm14a182cnZpaG9Xc1FzempuSGktdkUzeDFHbw?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMie0FVX3lxTE1SMU0zOTNOX3J0aW03SFlxbmJlUTdQU3JDQm9TNVBUaE51OTFHT1lXeVN0TVRmaGUwZlVEeUVGbWhxTnQ3bXk0b3h0ajlLTUNUTmVybXJLZnJuemFPT2Qzbm14a182cnZpaG9Xc1FzempuSGktdkUzeDFHbw?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Y1NvV19kRU0wdlVZSndlbzRrZVFCeHJEdFZWSlg0aDlkRHNYOXBMMnhBb1V4TnE0VEw1UlJpQWt6TlRWOEVTdUR4V1pET21hRGZvMkJLVmhoZU5UVXBr0gFkQVVfeXFMTVdqN2lkbHpjX3FKLUZQTnBoZVlva0FONk9DZTYtRWV5cERTLXlYdjVQOEVEaGxWeUV0cTI1TDNGZEh3dE51Q3dhRHpzaTB0MUYwMVJMNElERzJYUFZuOVVGdGNWTQ?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Y1NvV19kRU0wdlVZSndlbzRrZVFCeHJEdFZWSlg0aDlkRHNYOXBMMnhBb1V4TnE0VEw1UlJpQWt6TlRWOEVTdUR4V1pET21hRGZvMkJLVmhoZU5UVXBr0gFkQVVfeXFMTVdqN2lkbHpjX3FKLUZQTnBoZVlva0FONk9DZTYtRWV5cERTLXlYdjVQOEVEaGxWeUV0cTI1TDNGZEh3dE51Q3dhRHpzaTB0MUYwMVJMNElERzJYUFZuOVVGdGNWTQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNTExei14WGlsVi1meV80ZjNoU3lVZlJRQzYxcVFacHlSRk40SjhTcWhncjZKOTdvOGRHMWxUTm84cXNVRnNCYXNpMWhyU1hv?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNTExei14WGlsVi1meV80ZjNoU3lVZlJRQzYxcVFacHlSRk40SjhTcWhncjZKOTdvOGRHMWxUTm84cXNVRnNCYXNpMWhyU1hv?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiX0FVX3lxTE91cGZEZEMyTDExb3J3SjlHbVZYR3BqMHZIZEZobHhwOU5sMG0tYURYdEJkRlVvbk5uSjV5VzgtVHV3NTZmRTl5N0ltdnQyR0FESFhpX05MUVB0STVDZFZn?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiX0FVX3lxTE91cGZEZEMyTDExb3J3SjlHbVZYR3BqMHZIZEZobHhwOU5sMG0tYURYdEJkRlVvbk5uSjV5VzgtVHV3NTZmRTl5N0ltdnQyR0FESFhpX05MUVB0STVDZFZn?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XbmpERlY4WlZJWkxVdlpzV09mZG1BV2dZNnBzWlFRcXNySWpMazU3VEExblFhdUh2eG9HTWh2Z0I4RDI2eFNUSU00d3NHcEMwalE?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XbmpERlY4WlZJWkxVdlpzV09mZG1BV2dZNnBzWlFRcXNySWpMazU3VEExblFhdUh2eG9HTWh2Z0I4RDI2eFNUSU00d3NHcEMwalE?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMigAJBVV95cUxNZTM2czctNzdkeU1pTUhhWXFhaWI3ZE5OeU45SWpHczkweGxOLUR4aXlQZzUwOTA1ay03U0h4QVpmZlRqMlhiQXlCWVdjc05fX3BTNHhueTlIUnFDY20wRHRhRk5IRDZzaV9iT3RFdktfZUx6Vl9FZEJuajI5V2V5V2s0Mnh1RkY1TGxQM2R3ZTU4c1VpTDJocmxiVHVOdGJtT2RmMTRsTmZXb2w5VDdBNGxoTHNpREVXd3pXRTVSLXZXRlhYVGRudm1YNDBCRy1hMzZJM21YYUR1R3VDLTUyQmpnTVBxWW9tSUVpR1Q2TElnS205Nk84d2h4emFmT0hS?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMigAJBVV95cUxNZTM2czctNzdkeU1pTUhhWXFhaWI3ZE5OeU45SWpHczkweGxOLUR4aXlQZzUwOTA1ay03U0h4QVpmZlRqMlhiQXlCWVdjc05fX3BTNHhueTlIUnFDY20wRHRhRk5IRDZzaV9iT3RFdktfZUx6Vl9FZEJuajI5V2V5V2s0Mnh1RkY1TGxQM2R3ZTU4c1VpTDJocmxiVHVOdGJtT2RmMTRsTmZXb2w5VDdBNGxoTHNpREVXd3pXRTVSLXZXRlhYVGRudm1YNDBCRy1hMzZJM21YYUR1R3VDLTUyQmpnTVBxWW9tSUVpR1Q2TElnS205Nk84d2h4emFmT0hS?oc=5&hl=en-US&gl=US&ceid=US:en
+  → Crawl empty, using RSS description as fallback
+Crawling: https://news.google.com/rss/articles/CBMivwJBVV95cUxOdE1aUkJtQ2Y2YUNXQlp4XzJZVW5BX25nMjFja212MFEydGF0NXJ1U3Z0MHVhQTlmRGFHdDh3cFRWZElEUVFkSWw1ZDd3MzlqbTFwTkJnd2didHZKYnFsV0RHZVJwWGRMQ1BjcnJHdmhTYTFJN3lSTVFLcXc5ODlsb1VaUkRqN1ZrbXltdkhJdm01MEdHQzBNWURFSGIyb2dWcFpyc3RPTjRLWmR5azdZRjVlZHlTT0IwSHZUV3VUOXVSdHduR25fMHNISWZNdVkxM1ljcXVvYXB2Vm1zRWxtNFBfU0pzRlh0T0I4NHJzbnNGWnNHY21NazdGaW0zaHQ0X0xsRDRWdndkeFVyR1hSVktubTR4NlRyUnh5TmU0anlGRXdKT1d1MUYzWUJjc3Zxamg0bi1xQUdoWDBZMU9z?oc=5
+  → Resolved to: https://news.google.com/rss/articles/CBMivwJBVV95cUxOdE1aUkJtQ2Y2YUNXQlp4XzJZVW5BX25nMjFja212MFEydGF0NXJ1U3Z0MHVhQTlmRGFHdDh3cFRWZElEUVFkSWw1ZDd3MzlqbTFwTkJnd2didHZKYnFsV0RHZVJwWGRMQ1BjcnJHdmhTYTFJN3lSTVFLcXc5ODlsb1VaUkRqN1ZrbXltdkhJdm01MEdHQzBNWURFSGIyb2dWcFpyc3RPTjRLWmR5azdZRjVlZHlTT0IwSHZUV3VUOXVSdHduR25fMHNISWZNdVkxM1ljcXVvYXB2Vm1zRWxtNFBfU0pzRlh0T0I4NHJzbnNGWnNHY21NazdGaW0zaHQ0X0xsRDRWdndkeFVyR1hSVktubTR4NlRyUnh5TmU0anlGRXdKT1d1MUYzWUJjc3Zxamg0bi1xQUdoWDBZMU9z?oc=5&hl=en-US&gl=US&ceid=US:en
