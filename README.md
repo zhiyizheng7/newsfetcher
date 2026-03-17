@@ -122,6 +122,7 @@ TelegramBot.java
 1. ...
 ...
 ```
+<img width="870" height="1882" alt="image" src="https://github.com/user-attachments/assets/075f5fc8-36a4-4614-badf-1398e6d396f3" />
 
 ---
 
